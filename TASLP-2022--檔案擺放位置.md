@@ -1,3 +1,7 @@
+# 這個repo會用的資料
+---
+
+
 ### 切過的音檔：
 ---
 
@@ -12,3 +16,8 @@
 ### Alignment
 ---
 /ADOS/Shared_resources/ASR_Alignment/Alignment_DAAIKidFullDeceptCSRCformosa_all_Trans_ADOS_train_happynvalid_langMapped_chain
+
+
+# [Additional] 原始資料(音檔、逐字稿)
+---
+/ADOS/Shared_resources/ADOS_data_總集合/{Audio_raw | AudioNoiseout_ADOS | Transcript_ADOS}
